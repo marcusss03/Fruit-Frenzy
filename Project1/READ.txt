@@ -1,0 +1,3 @@
+EXE file is in the Release folder that is present within the starting file
+
+60 Second video is also present below this txt file

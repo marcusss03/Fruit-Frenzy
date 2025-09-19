@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marcu\\Desktop\\Project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37AB9B38-93AC-46F6-BE65-FC6F74B7A175}|Project1\\Project1.vcxproj|C:\\Users\\marcu\\Desktop\\Project1\\Project1\\Assets\\Leaderboard.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{37AB9B38-93AC-46F6-BE65-FC6F74B7A175}|Project1\\Project1.vcxproj|solutionrelative:Project1\\Assets\\Leaderboard.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37AB9B38-93AC-46F6-BE65-FC6F74B7A175}|Project1\\Project1.vcxproj|C:\\Users\\marcu\\Desktop\\Project1\\Project1\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{37AB9B38-93AC-46F6-BE65-FC6F74B7A175}|Project1\\Project1.vcxproj|solutionrelative:Project1\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37AB9B38-93AC-46F6-BE65-FC6F74B7A175}|Project1\\Project1.vcxproj|C:\\Users\\marcu\\Desktop\\Project1\\Project1\\fruit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{37AB9B38-93AC-46F6-BE65-FC6F74B7A175}|Project1\\Project1.vcxproj|solutionrelative:Project1\\fruit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37AB9B38-93AC-46F6-BE65-FC6F74B7A175}|Project1\\Project1.vcxproj|C:\\Users\\marcu\\Desktop\\Project1\\Project1\\window.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{37AB9B38-93AC-46F6-BE65-FC6F74B7A175}|Project1\\Project1.vcxproj|solutionrelative:Project1\\window.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37AB9B38-93AC-46F6-BE65-FC6F74B7A175}|Project1\\Project1.vcxproj|C:\\Users\\marcu\\Desktop\\Project1\\Project1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{37AB9B38-93AC-46F6-BE65-FC6F74B7A175}|Project1\\Project1.vcxproj|solutionrelative:Project1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Leaderboard.txt",
+              "DocumentMoniker": "C:\\Users\\marcu\\Desktop\\Project1\\Project1\\Assets\\Leaderboard.txt",
+              "RelativeDocumentMoniker": "Project1\\Assets\\Leaderboard.txt",
+              "ToolTip": "C:\\Users\\marcu\\Desktop\\Project1\\Project1\\Assets\\Leaderboard.txt",
+              "RelativeToolTip": "Project1\\Assets\\Leaderboard.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-05-02T13:11:18.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "window.cpp",
+              "DocumentMoniker": "C:\\Users\\marcu\\Desktop\\Project1\\Project1\\window.cpp",
+              "RelativeDocumentMoniker": "Project1\\window.cpp",
+              "ToolTip": "C:\\Users\\marcu\\Desktop\\Project1\\Project1\\window.cpp",
+              "RelativeToolTip": "Project1\\window.cpp",
+              "ViewState": "AQIAACcAAAAAAAAAAAAAADEAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-02T11:06:40.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "fruit.cpp",
+              "DocumentMoniker": "C:\\Users\\marcu\\Desktop\\Project1\\Project1\\fruit.cpp",
+              "RelativeDocumentMoniker": "Project1\\fruit.cpp",
+              "ToolTip": "C:\\Users\\marcu\\Desktop\\Project1\\Project1\\fruit.cpp",
+              "RelativeToolTip": "Project1\\fruit.cpp",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAA0AAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-02T10:52:46.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "game.cpp",
+              "DocumentMoniker": "C:\\Users\\marcu\\Desktop\\Project1\\Project1\\game.cpp",
+              "RelativeDocumentMoniker": "Project1\\game.cpp",
+              "ToolTip": "C:\\Users\\marcu\\Desktop\\Project1\\Project1\\game.cpp",
+              "RelativeToolTip": "Project1\\game.cpp",
+              "ViewState": "AQIAAEgAAAAAAAAAAAD4v1oAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-02T10:51:24.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\marcu\\Desktop\\Project1\\Project1\\main.cpp",
+              "RelativeDocumentMoniker": "Project1\\main.cpp",
+              "ToolTip": "C:\\Users\\marcu\\Desktop\\Project1\\Project1\\main.cpp",
+              "RelativeToolTip": "Project1\\main.cpp",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-02T10:51:19.846Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
